@@ -1,9 +1,5 @@
 We will be creating a dating app for Calvin students who want to date within Calvin College.  Unlike OKCupid or Match.com, our app will tailor the app specifically to what Calvin students care about.
 
-* Survey
-* Date Suggestions
-* Local
-
-      * Survey tailored to Calvin students' interests, like denomination affiliation, attendance of campus events, and major.
-      * Date suggestions on or around campus.
-      * Restrict search results to Calvin students.
+* Survey tailored to Calvin students' interests, like denomination affiliation, attendance of campus events, and major.
+* Date Suggestions on or around campus.
+* LocalRestrict search results to Calvin students.
