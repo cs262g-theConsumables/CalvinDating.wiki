@@ -4,4 +4,5 @@ This section provides a variety of views of the system architecture, based on wh
 * Data View
 * Interface View
 * Deployment View
+
 Each section should summarizes the key architectural decisions documented in that view and explain why they were made.
