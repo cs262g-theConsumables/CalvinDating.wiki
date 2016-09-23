@@ -1,0 +1,1 @@
+This section should allow a user to get a copy of your system (or system prototype), including on-line documentation, and install it in their own environment.
